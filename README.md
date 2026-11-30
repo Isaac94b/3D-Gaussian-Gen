@@ -28,7 +28,7 @@ Go to **[Releases](../../releases/latest)** and download the file for your syste
 |---|---|---|
 | Windows 10/11 | `3d-gaussian-gen-windows-x86_64.zip` | Unzip, double-click `3d-gaussian-gen.exe`. If “Windows protected your PC” appears: **More info → Run anyway**. |
 | Linux (x86_64) | `3d-gaussian-gen-linux-x86_64.tar.gz` | Extract, then run `./3d-gaussian-gen`. |
-| macOS | *coming soon* | Unzip, right-click the app → **Open** → **Open** (the app is not notarised). |
+| macOS 11+ (Apple Silicon and Intel) | `3d-gaussian-gen-macos-universal.zip` | Unzip, right-click the app → **Open** → **Open** (the app is not notarised). If macOS says the app is damaged, see `HOW-TO-OPEN.txt` in the zip. |
 
 The app runs offline and installs nothing. It needs normal graphics drivers (OpenGL); it may not start over
 Remote Desktop or in a virtual machine.
